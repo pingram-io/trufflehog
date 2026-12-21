@@ -594,6 +594,7 @@ import (
 	"github.com/trufflesecurity/trufflehog/v3/pkg/detectors/phraseaccesstoken"
 	"github.com/trufflesecurity/trufflehog/v3/pkg/detectors/pinata"
 	"github.com/trufflesecurity/trufflehog/v3/pkg/detectors/pinecone"
+	"github.com/trufflesecurity/trufflehog/v3/pkg/detectors/pingram"
 	"github.com/trufflesecurity/trufflehog/v3/pkg/detectors/pipedream"
 	"github.com/trufflesecurity/trufflehog/v3/pkg/detectors/pipedrive"
 	"github.com/trufflesecurity/trufflehog/v3/pkg/detectors/pivotaltracker"
@@ -1530,6 +1531,7 @@ func buildDetectorList() []detectors.Detector {
 		&phraseaccesstoken.Scanner{},
 		&pinata.Scanner{},
 		&pinecone.Scanner{},
+		&pingram.Scanner{},
 		&pipedream.Scanner{},
 		&pipedrive.Scanner{},
 		&pivotaltracker.Scanner{},

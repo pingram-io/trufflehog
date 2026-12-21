@@ -1140,6 +1140,7 @@ const (
 	DetectorType_Unkey                          DetectorType = 1082
 	DetectorType_ProntunoApiKey                 DetectorType = 1083
 	DetectorType_ProntunoSmtpPassword           DetectorType = 1084
+	DetectorType_Pingram                        DetectorType = 1085
 )
 
 // Enum value maps for DetectorType.
@@ -2226,6 +2227,7 @@ var (
 		1082: "Unkey",
 		1083: "ProntunoApiKey",
 		1084: "ProntunoSmtpPassword",
+		1085: "Pingram",
 	}
 	DetectorType_value = map[string]int32{
 		"Alibaba":                               0,
@@ -3309,6 +3311,7 @@ var (
 		"Unkey":                             1082,
 		"ProntunoApiKey":                    1083,
 		"ProntunoSmtpPassword":              1084,
+		"Pingram":                           1085,
 	}
 )
 
